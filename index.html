@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <!-- Título, descrição e indexação são regravados pelo editor a partir de dados/restaurante.json -->
+  <title>Disco Quente · Pizzaria</title>
+  <meta name="description" content="Cardápio da Disco Quente: quatro pizzas salgadas e uma doce, em três tamanhos. Monte a sacola e combine o pedido com a equipe.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#B42519">
+  <meta name="color-scheme" content="light">
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" href="imagens/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fontes/fraunces-titulos.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fontes/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/estilo.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="pular" href="#cardapio">Pular para o cardápio</a>
+  <div id="voz" class="so-leitor" role="status" aria-live="polite"></div>
+
+  <header class="topo">
+    <div class="topo-dentro">
+      <h1 class="topo-marca"><a href="#inicio" data-marca></a></h1>
+      <p class="demo" data-demonstracao hidden>Demonstração</p>
+      <nav id="navegacao" class="navegacao" aria-label="Principal">
+        <a href="#cardapio">Cardápio</a>
+        <a href="#historia">Nossa história</a>
+        <a href="#como-pedir">Como pedir</a>
+      </nav>
+      <button type="button" id="abrir-sacola" class="abrir-sacola" data-icone="sacola">
+        <span class="abrir-sacola-texto">Sacola</span>
+        <span id="sacola-contador" class="contador" hidden>0</span>
+      </button>
+      <button type="button" id="abrir-menu" class="abrir-menu" aria-expanded="false" aria-controls="navegacao" aria-label="Abrir menu" data-icone="menu"></button>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="abertura" aria-labelledby="destaque-nome">
+      <div class="abertura-grade">
+        <div id="palco" class="palco"></div>
+        <div id="destaque-texto" class="destaque"></div>
+      </div>
+      <nav class="faixas-caixa" aria-label="Escolher o sabor em destaque">
+        <ul id="faixas" class="faixas"></ul>
+      </nav>
+    </section>
+
+    <section id="cardapio" class="cardapio" aria-labelledby="cardapio-titulo">
+      <div class="cardapio-topo miolo">
+        <h2 id="cardapio-titulo" class="titulo" tabindex="-1"></h2>
+        <div class="cardapio-apoio">
+          <p id="cardapio-introducao" class="chamada"></p>
+          <p id="cardapio-minimo"></p>
+          <nav id="atalhos" class="atalhos" aria-label="Partes do cardápio"></nav>
+        </div>
+      </div>
+      <div id="lado-a" class="lado miolo">
+        <h3 class="lado-titulo"></h3>
+        <div class="sabores sabores-a"></div>
+      </div>
+      <div class="alergia miolo" role="note">
+        <p data-icone="atencao"><span id="aviso-alergia-texto"></span></p>
+      </div>
+      <div id="lado-b" class="lado lado-b">
+        <div class="miolo">
+          <h3 class="lado-titulo"></h3>
+          <div class="sabores sabores-b"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="historia" class="historia" aria-labelledby="historia-titulo">
+      <div class="historia-grade miolo">
+        <h2 id="historia-titulo" class="titulo"></h2>
+        <div id="historia-foto" class="historia-foto"></div>
+        <div id="historia-texto" class="historia-texto"></div>
+        <div id="encarte" class="encarte" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section id="como-pedir" class="como" aria-labelledby="como-titulo">
+      <div class="como-grade miolo">
+        <h2 id="como-titulo" class="titulo">Como pedir</h2>
+        <ol class="passos">
+          <li><h3>Escolha a pizza.</h3><p>Veja os ingredientes, selecione o tamanho e adicione à sacola.</p></li>
+          <li><h3>Confira a sacola.</h3><p>Ajuste as quantidades e confira o subtotal das pizzas.</p></li>
+          <li><h3>Combine com a equipe.</h3><p>Abra o WhatsApp, revise a mensagem e toque em enviar. Confirme com o restaurante a disponibilidade, a entrega ou retirada, o prazo e o valor final.</p></li>
+        </ol>
+        <p id="caminho-ifood" class="caminho-ifood">Vai pedir pelo iFood? A escolha e a conclusão acontecem dentro da loja da plataforma. Os itens da sacola deste site não passam para lá.</p>
+      </div>
+    </section>
+
+    <section id="contato" class="contato" aria-labelledby="contato-titulo">
+      <div class="contato-grade miolo">
+        <h2 id="contato-titulo" class="titulo">Fale com a equipe</h2>
+        <div>
+          <ul id="canais" class="canais"></ul>
+          <dl id="dados-da-casa" class="dados-da-casa"></dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="rodape-grade miolo">
+      <div class="rodape-marca"><p data-marca></p><p class="rodape-assinatura" data-assinatura></p></div>
+      <nav aria-label="Rodapé"><ul>
+        <li><a href="#cardapio">Cardápio</a></li>
+        <li><a href="#historia">Nossa história</a></li>
+        <li><a href="#como-pedir">Como pedir</a></li>
+        <li><a href="#contato">Atendimento</a></li>
+      </ul></nav>
+      <nav aria-label="Documentos"><ul>
+        <li><a href="#privacidade" data-documento="privacidade">Política de Privacidade</a></li>
+        <li><a href="#termos" data-documento="termos">Termos de Uso</a></li>
+        <li><a href="#armazenamento" data-documento="armazenamento">Cookies e armazenamento</a></li>
+      </ul></nav>
+      <div class="rodape-notas">
+        <p data-demonstracao hidden>Site de demonstração de uma pizzaria fictícia. Nenhum pedido feito aqui é enviado.</p>
+        <p id="creditos"></p>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" id="barra-sacola" class="barra-sacola" hidden>
+    <span>Ver sacola</span><span id="barra-quantas" class="barra-quantas"></span><strong id="barra-total"></strong>
+  </button>
+
+  <dialog id="sacola" class="painel painel-lateral" aria-labelledby="sacola-titulo">
+    <div class="painel-dentro">
+      <div id="vista-lista" class="vista">
+        <div class="painel-topo">
+          <h2 id="sacola-titulo" tabindex="-1">Sua sacola</h2>
+          <button type="button" class="botao-icone" data-fechar aria-label="Fechar sacola" data-icone="fechar"></button>
+        </div>
+        <div id="sacola-voz" class="so-leitor" role="status"></div>
+        <div id="sacola-aviso" class="sacola-aviso" hidden>
+          <p id="sacola-recado" role="status"></p>
+          <button type="button" id="sacola-desfazer" hidden>Desfazer</button>
+        </div>
+        <div id="sacola-vazia" class="sacola-vazia">
+          <p class="sacola-vazia-titulo">Sua sacola está vazia</p>
+          <button type="button" id="sacola-escolher" class="botao botao-principal">Escolher uma pizza</button>
+        </div>
+        <div id="sacola-cheia" class="sacola-cheia" hidden>
+          <ul id="sacola-itens" class="itens"></ul>
+          <div class="sacola-notas">
+            <p>A seleção vale para esta visita. Se recarregar a página, a sacola começa vazia.</p>
+            <button type="button" id="sacola-esvaziar" class="botao-remover" data-icone="lixeira"><span>Esvaziar sacola</span></button>
+          </div>
+        </div>
+        <div id="sacola-rodape" class="painel-rodape" hidden>
+          <dl id="sacola-condicoes" class="condicoes"></dl>
+          <p class="subtotal"><span>Subtotal das pizzas</span><strong id="sacola-subtotal"></strong></p>
+          <p class="subtotal-nota">Confira entrega, prazo e valor final com a pizzaria.</p>
+          <button type="button" id="ir-para-revisao" class="botao botao-principal"><span>Continuar no WhatsApp</span></button>
+          <p id="sacola-ifood" class="sacola-ifood" hidden></p>
+        </div>
+      </div>
+      <div id="vista-revisao" class="vista" hidden>
+        <div class="painel-topo">
+          <button type="button" id="voltar-para-lista" class="botao-icone" aria-label="Voltar para a sacola" data-icone="voltar"></button>
+          <h2 id="revisao-titulo" tabindex="-1">Confira a mensagem</h2>
+          <button type="button" class="botao-icone" data-fechar aria-label="Fechar sacola" data-icone="fechar"></button>
+        </div>
+        <div class="revisao">
+          <p id="revisao-explica"></p>
+          <p id="mensagem-pronta" class="comanda"></p>
+          <p id="revisao-demo" class="revisao-demo" hidden>Esta é uma demonstração: nenhuma conversa é aberta e nada é enviado. No site em funcionamento, o próximo toque abriria o WhatsApp com este texto.</p>
+          <p id="mensagem-longa" class="revisao-demo" hidden>O pedido ficou grande demais para ir pronto no link. Copie o resumo, abra a conversa e cole o texto.</p>
+        </div>
+        <div class="painel-rodape">
+          <a id="abrir-conversa" class="botao botao-principal" target="_blank" rel="noopener noreferrer" hidden>Abrir o WhatsApp<span class="so-leitor"> (abre em nova aba)</span></a>
+          <button type="button" id="copiar-resumo" class="botao botao-contorno" data-icone="copiar"><span>Copiar resumo</span></button>
+          <p id="copiado" class="copiado" role="status"></p>
+          <div id="copia-manual" hidden><label for="copia-texto">Resumo do pedido</label><textarea id="copia-texto" readonly rows="6"></textarea></div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="documento" class="painel painel-documento" aria-labelledby="documento-titulo">
+    <div class="painel-dentro">
+      <div class="painel-topo">
+        <h2 id="documento-titulo" tabindex="-1"></h2>
+        <button type="button" class="botao-icone" data-fechar aria-label="Fechar e voltar ao cardápio" data-icone="fechar"></button>
+      </div>
+      <nav id="documento-navegacao" class="documento-navegacao" aria-label="Outros documentos"></nav>
+      <div id="documento-corpo" class="documento-corpo"></div>
+      <div class="documento-fim"><button type="button" class="botao botao-contorno" data-fechar>Voltar ao cardápio</button></div>
+    </div>
+  </dialog>
+
+  <dialog id="canal" class="painel painel-canal" aria-labelledby="canal-titulo">
+    <div class="painel-dentro">
+      <h2 id="canal-titulo" tabindex="-1"></h2>
+      <div id="canal-corpo"></div>
+      <button type="button" class="botao botao-principal" data-fechar>Entendi</button>
+    </div>
+  </dialog>
+
+  <div id="falha" class="falha" role="alert" hidden>
+    <p>Não conseguimos carregar o cardápio agora.</p>
+    <button type="button" id="tentar-de-novo" class="botao botao-principal">Tentar de novo</button>
+  </div>
+  <noscript><p class="falha">Este cardápio precisa de JavaScript para calcular a sacola. Ative o JavaScript do navegador para ver os sabores e os preços.</p></noscript>
+</body>
+</html>

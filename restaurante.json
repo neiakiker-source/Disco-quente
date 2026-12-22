@@ -1,0 +1,148 @@
+{
+  "versaoDoFormato": 1,
+  "modoDemonstracao": true,
+  "nome": "Disco Quente",
+  "categoria": "Pizzaria",
+  "assinatura": "Pizza no prato. Vinil na vitrola.",
+  "idioma": "pt-BR",
+  "moeda": "BRL",
+  "precosEmCentavos": {
+    "P": 3500,
+    "M": 4000,
+    "G": 5050
+  },
+  "saborInicial": "calabresa",
+  "tamanhoInicial": "P",
+  "whatsapp": "",
+  "urlIFood": "",
+  "urlGoogleMaps": "",
+  "canaisRevisados": {
+    "whatsapp": false,
+    "ifood": false,
+    "googleMaps": false
+  },
+  "mostrarLocalizacao": true,
+  "endereco": "",
+  "horarios": "",
+  "areaDeEntrega": "",
+  "condicoesDeEntrega": "",
+  "condicoesDeRetirada": "",
+  "formasDePagamento": "",
+  "nomeEmpresarial": "",
+  "identificacaoFiscalPublica": "",
+  "emailAtendimento": "",
+  "contatoPrivacidade": "",
+  "dataDeRevisaoDosTextos": "",
+  "tamanhos": [
+    { "sigla": "P", "nome": "Pequena", "detalhe": "" },
+    { "sigla": "M", "nome": "Média", "detalhe": "" },
+    { "sigla": "G", "nome": "Grande", "detalhe": "" }
+  ],
+  "textos": {
+    "descricaoDaPagina": "Cardápio da {nome}: quatro pizzas salgadas e uma doce, em três tamanhos. Monte a sacola e combine o pedido com a equipe.",
+    "tituloDoCardapio": "Os cinco sabores",
+    "introducaoDoCardapio": "Quatro salgadas no lado A. Uma doce no lado B.",
+    "avisoDeAlergia": "Tem alguma alergia alimentar? Confirme os ingredientes e as condições de preparo com a equipe antes de pedir.",
+    "complementoDosTermos": "",
+    "complementoDaPrivacidade": ""
+  },
+  "lados": {
+    "A": { "nome": "Lado A", "categoria": "Salgadas", "singular": "Salgada" },
+    "B": { "nome": "Lado B", "categoria": "Doces", "singular": "Doce" }
+  },
+  "catalogo": [
+    {
+      "id": "frango-requeijao",
+      "codigo": "A1",
+      "lado": "A",
+      "nome": "Frango com requeijão",
+      "descricao": "Frango desfiado e temperado, muçarela e faixas de requeijão cremoso sobre molho de tomate.",
+      "ingredientes": ["molho de tomate", "muçarela", "frango desfiado e temperado", "requeijão cremoso"],
+      "alertaDeAlergenico": "",
+      "tamanhos": ["P", "M", "G"],
+      "foto": {
+        "pequena": "imagens/frango-requeijao-320.webp",
+        "media": "imagens/frango-requeijao-640.webp",
+        "grande": "imagens/frango-requeijao-1080.webp",
+        "textoAlternativo": "Pizza de frango desfiado com faixas de requeijão sobre a muçarela."
+      }
+    },
+    {
+      "id": "calabresa",
+      "codigo": "A2",
+      "lado": "A",
+      "nome": "Calabresa",
+      "descricao": "Calabresa em rodelas, cebola em anéis finos e orégano sobre muçarela e molho de tomate.",
+      "ingredientes": ["molho de tomate", "muçarela", "linguiça calabresa em rodelas", "cebola", "orégano"],
+      "alertaDeAlergenico": "",
+      "tamanhos": ["P", "M", "G"],
+      "foto": {
+        "pequena": "imagens/calabresa-320.webp",
+        "media": "imagens/calabresa-640.webp",
+        "grande": "imagens/calabresa-1080.webp",
+        "textoAlternativo": "Pizza de calabresa com anéis finos de cebola e orégano."
+      }
+    },
+    {
+      "id": "carne-seca",
+      "codigo": "A3",
+      "lado": "A",
+      "nome": "Carne seca",
+      "descricao": "Carne seca desfiada, cebola roxa e queijo coalho dourado, com um toque de cheiro-verde.",
+      "ingredientes": ["carne seca desfiada", "queijo coalho", "cebola roxa", "cheiro-verde"],
+      "alertaDeAlergenico": "",
+      "tamanhos": ["P", "M", "G"],
+      "foto": {
+        "pequena": "imagens/carne-seca-320.webp",
+        "media": "imagens/carne-seca-640.webp",
+        "grande": "imagens/carne-seca-1080.webp",
+        "textoAlternativo": "Pizza de carne seca desfiada com queijo coalho e cebola roxa."
+      }
+    },
+    {
+      "id": "camarao",
+      "codigo": "A4",
+      "lado": "A",
+      "nome": "Camarão",
+      "descricao": "Camarões salteados no alho, muçarela derretida e salsinha fresca sobre molho de tomate.",
+      "ingredientes": ["molho de tomate", "muçarela", "camarão", "alho", "salsinha"],
+      "alertaDeAlergenico": "Contém camarão, que é um crustáceo.",
+      "tamanhos": ["P", "M", "G"],
+      "foto": {
+        "pequena": "imagens/camarao-320.webp",
+        "media": "imagens/camarao-640.webp",
+        "grande": "imagens/camarao-1080.webp",
+        "textoAlternativo": "Pizza de camarão com alho, muçarela e salsinha."
+      }
+    },
+    {
+      "id": "chocolate-morango",
+      "codigo": "B1",
+      "lado": "B",
+      "nome": "Chocolate com morango",
+      "descricao": "Chocolate ao leite cremoso sobre a massa assada, com morangos frescos fatiados e raspas de chocolate.",
+      "ingredientes": ["massa assada", "chocolate ao leite", "morango", "raspas de chocolate"],
+      "alertaDeAlergenico": "",
+      "tamanhos": ["P", "M", "G"],
+      "foto": {
+        "pequena": "imagens/chocolate-morango-320.webp",
+        "media": "imagens/chocolate-morango-640.webp",
+        "grande": "imagens/chocolate-morango-1080.webp",
+        "textoAlternativo": "Pizza doce coberta com chocolate ao leite, morangos fatiados e raspas de chocolate."
+      }
+    }
+  ],
+  "historia": {
+    "titulo": "De onde veio o lado B?",
+    "paragrafos": [
+      "Na primeira noite, Lia escreveu o cardápio numa capa de disco de papel pardo. Couberam quatro pizzas. Quando o irmão apareceu com os morangos e perguntou onde entrava a de chocolate, ela virou a capa e escreveu “Lado B” em letras enormes.",
+      "A brincadeira ficou. A especialidade da Lia é a de carne seca com queijo coalho, que ela tira do forno assim que os cubinhos começam a dourar. O irmão cuida do lado B e só corta os morangos quando a massa doce está pronta. Por aqui, escolher o disco que vai tocar dá quase tanta conversa quanto escolher a pizza."
+    ],
+    "foto": {
+      "pequena": "imagens/historia-760.webp",
+      "grande": "imagens/historia-1400.webp",
+      "textoAlternativo": "Massa de pizza sobre uma tábua enfarinhada, ao lado de uma capa de disco de papel pardo com um vinil. Ao fundo, desfocados, uma vitrola e o forno aceso."
+    }
+  },
+  "creditosDasImagens": "Imagens ilustrativas, geradas por inteligência artificial."
+}

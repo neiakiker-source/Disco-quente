@@ -1,0 +1,13 @@
+{
+  "name": "disco-quente",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Cardápio digital de pizzaria, com sacola no navegador e editor local.",
+  "scripts": {
+    "abrir": "node ferramentas/servidor.mjs",
+    "montar": "node ferramentas/montar.mjs",
+    "testar": "node --test testes/nucleo.test.mjs"
+  },
+  "engines": { "node": ">=20" }
+}

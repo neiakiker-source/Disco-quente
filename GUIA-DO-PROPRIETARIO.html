@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Guia do proprietário</title>
+<style>
+  :root { color-scheme: light; --tinta: #211913; --tomate: #B42519; --papel: #FFF6DF; --manteiga: #FFDC70; --linha: rgb(33 25 19 / .22); }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--papel); color: var(--tinta); font: 400 1.0625rem/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 46rem; margin-inline: auto; padding: 40px 20px 80px; }
+  h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; line-height: 1.15; text-wrap: balance; }
+  h1 { font-size: 2.4rem; margin: 0 0 12px; }
+  h2 { font-size: 1.6rem; margin: 56px 0 10px; padding-top: 18px; border-top: 2px solid var(--tinta); }
+  h3 { font-size: 1.15rem; margin: 28px 0 4px; }
+  p, ul, ol { margin: 0 0 14px; }
+  ol, ul { padding-left: 1.4rem; }
+  li { margin-bottom: 6px; }
+  a { color: var(--tomate); overflow-wrap: anywhere; }
+  code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .92em; background: #fff; padding: 1px 5px; border-radius: 4px; overflow-wrap: anywhere; }
+  .aviso { background: var(--manteiga); padding: 16px 18px; border-radius: 10px; }
+  .aviso p:last-child { margin: 0; }
+  .indice { columns: 2 16rem; padding: 0; list-style: none; }
+  .rolar { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: 1rem; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--linha); }
+  th code, td code { white-space: nowrap; }
+  th[scope="row"] { white-space: nowrap; }
+  blockquote { margin: 0 0 14px; padding: 14px 18px; background: #fff; border-radius: 10px; }
+  .caixas { list-style: none; padding: 0; }
+  .caixas label { display: flex; gap: 10px; align-items: flex-start; }
+  .caixas input { width: 20px; height: 20px; margin-top: 4px; flex: none; accent-color: var(--tomate); }
+</style>
+</head>
+<body>
+<main>
+<h1>Guia do proprietário</h1>
+<p>Este guia é só para você. Ele fica fora da pasta que vai para a internet, junto com o editor.</p>
+<div class="aviso"><p><strong>Mudar uma cópia é diferente de mudar o site de todo mundo.</strong> O que você altera no editor vale só no seu computador. Os clientes só veem a mudança depois que você envia os arquivos novos para a hospedagem.</p></div>
+
+<h2>O que tem no pacote</h2>
+<div class="rolar"><table>
+<tr><th scope="row"><code>previa/disco-quente.html</code></th><td>O site inteiro em um arquivo. Dois cliques e ele abre, mesmo sem internet. Serve para testar.</td></tr>
+<tr><th scope="row"><code>editor/editor.html</code></th><td>O editor. Dois cliques e ele abre. Guarde só com você.</td></tr>
+<tr><th scope="row"><code>site/</code></th><td>A única pasta que vai para a hospedagem. Ela precisa de um servidor, por isso não abre direito com dois cliques.</td></tr>
+<tr><th scope="row"><code>CREDITOS-DAS-IMAGENS.html</code></th><td>De onde veio cada imagem e com qual licença.</td></tr>
+<tr><th scope="row"><code>ferramentas/</code> e <code>testes/</code></th><td>Para quem programa. Você não precisa delas no dia a dia.</td></tr>
+</table></div>
+
+<h2>Mudar o que está escrito</h2>
+<h3>Nome da pizzaria</h3>
+<ol><li>Abra o editor e vá até “Nome e apresentação”.</li><li>Troque o campo “Nome da pizzaria”. O topo, o rodapé, os documentos, a aba do navegador e a mensagem do WhatsApp mudam juntos.</li><li>Confira na prévia ao lado.</li></ol>
+<h3>História</h3>
+<ol><li>Vá até “História” e troque o título e o texto. Deixe uma linha em branco entre os parágrafos.</li><li>Conte algo que aconteceu de verdade. A história que veio no site foi inventada para a demonstração: Lia e o irmão não existem.</li></ol>
+<h3>Preços</h3>
+<ol><li>Vá até “Preços” e escreva o valor em reais, por exemplo <code>50,50</code>.</li><li>Cada preço vale para os cinco sabores. Ele muda nos botões, na sacola e na mensagem ao mesmo tempo.</li></ol>
+<h3>Fotos, sem deformar a pizza</h3>
+<ol><li>Tire a foto de cima, com a pizza inteira e uma folga em volta. O ideal é ter pelo menos 1080 pixels de lado.</li><li>No editor, abra o sabor e toque em “Trocar foto”.</li><li>Use “Tamanho”, “Lateral” e “Altura” até a borda da pizza encostar no círculo. O editor recorta, nunca estica.</li><li>Atualize a “Descrição da foto para leitores de tela”.</li></ol>
+<p>Use fotos suas ou fotos com licença que permita uso comercial. Uma imagem do Google sem licença clara pode gerar cobrança.</p>
+<h3>Desfazer</h3>
+<p>Cada campo alterado tem o próprio botão de desfazer. “Desfazer tudo” volta para a configuração que estava aberta.</p>
+
+<h2>Ligar WhatsApp, iFood e Google Maps</h2>
+<p>No editor, vá até “Para onde vai o cliente”. Um canal só funciona para o cliente quando três coisas estão certas: o endereço é válido, você marcou “Conferi” e o modo de demonstração está desligado.</p>
+<ol>
+<li><strong>WhatsApp:</strong> digite o número com 55, o DDD e o número completo.</li>
+<li><strong>iFood:</strong> abra a página da sua loja em www.ifood.com.br e copie o endereço completo da barra do navegador. Links encurtados não são aceitos, porque não dá para ver aonde levam. Abra o link curto e copie o endereço final.</li>
+<li><strong>Google Maps:</strong> abra a sua pizzaria no Maps, toque em Compartilhar e copie o link. Se a loja só faz entrega, desmarque “Mostrar a localização no site”.</li>
+<li>Abra cada link antes de marcar “Conferi”. O editor reconhece o formato do endereço, mas não sabe se a loja é sua.</li>
+</ol>
+<h3>Revisar a mensagem do pedido</h3>
+<ol><li>Na prévia do editor, coloque duas pizzas na sacola e toque em “Continuar no WhatsApp”.</li><li>Leia a mensagem inteira. Ela é montada com os nomes, os tamanhos e os preços do cardápio.</li><li>Lembre a equipe: abrir a conversa não confirma o pedido. O cliente ainda precisa tocar em enviar, e vocês precisam responder com disponibilidade, prazo e valor final.</li></ol>
+<h3>Pedir para o Claude trocar os links</h3>
+<p>Se preferir, envie nesta conversa, ou em uma nova com o pacote anexado, uma mensagem como esta:</p>
+<blockquote>Troque os canais da pizzaria. WhatsApp: 55 11 9XXXX-XXXX. iFood: https://www.ifood.com.br/delivery/… Google Maps: https://maps.app.goo.gl/… Já conferi que os três são meus. Desligue o modo de demonstração, rode os testes e me devolva o pacote atualizado.</blockquote>
+<p>Não envie senha de nenhuma conta. Para trocar links, ninguém precisa dela.</p>
+
+<h2>Sair da demonstração e publicar</h2>
+<ol>
+<li>Preencha os dados da seção “O que ainda falta”, logo abaixo.</li>
+<li>No editor, desmarque “Modo de demonstração ligado”. O aviso “Demonstração” some, os canais conferidos passam a abrir de verdade e o site deixa de pedir aos buscadores para não aparecer.</li>
+<li>Baixe o <strong>pacote para a hospedagem</strong> e o arquivo <code>restaurante.json</code>.</li>
+<li>Extraia o pacote por cima da pasta <code>site/</code> e envie o conteúdo de <code>site/</code> para a hospedagem. Nunca envie a pasta <code>editor/</code>.</li>
+<li>Quer o caminho mais simples? Baixe o “site em um arquivo só”, mude o nome para <code>index.html</code> e envie só ele.</li>
+</ol>
+<h3>Conferir depois de publicar</h3>
+<ol>
+<li>Abra o endereço do site em uma janela anônima ou em outro celular. Assim você não vê uma cópia antiga guardada no navegador.</li>
+<li>Confira o nome, os três preços e uma pizza de cada lado.</li>
+<li>Monte um pedido, abra o WhatsApp e confirme que a conversa é com o número certo.</li>
+<li>Toque em iFood e em Google Maps.</li>
+</ol>
+<h3>Voltar para a versão anterior</h3>
+<ol><li>Guarde uma cópia da pasta <code>site/</code> e do <code>restaurante.json</code> sempre que uma versão funcionar, com a data no nome.</li><li>Se algo der errado, envie a pasta antiga de volta para a hospedagem.</li><li>Para corrigir com calma, use “Importar configuração” no editor e abra o <code>restaurante.json</code> antigo.</li></ol>
+
+<h2>O que ainda falta</h2>
+<p>Nada disso foi inventado para a demonstração. São dados que só você tem.</p>
+<ul class="caixas">
+<li><label><input type="checkbox"><span>Número do WhatsApp, página da loja no iFood e link do Google Maps</span></label></li>
+<li><label><input type="checkbox"><span>Endereço, horários e área de entrega</span></label></li>
+<li><label><input type="checkbox"><span>Condições e custo de entrega, condições de retirada e formas de pagamento. Eles aparecem também na sacola, antes de o cliente chamar no WhatsApp.</span></label></li>
+<li><label><input type="checkbox"><span>Nome empresarial, CNPJ e e-mail de atendimento</span></label></li>
+<li><label><input type="checkbox"><span>Contato para assuntos de privacidade</span></label></li>
+<li><label><input type="checkbox"><span>Preços reais, se forem diferentes de R$ 35,00, R$ 40,00 e R$ 50,50, e o diâmetro de cada tamanho</span></label></li>
+<li><label><input type="checkbox"><span>Fotos das suas pizzas. As que vieram são ilustrativas e não mostram o seu produto.</span></label></li>
+<li><label><input type="checkbox"><span>Revisão da Política de Privacidade, dos Termos de Uso e do texto de cookies por alguém que entenda do assunto. Só depois preencha a data de revisão.</span></label></li>
+</ul>
+<p>As marcas acima não ficam salvas. A lista atualizada também aparece no fim do editor.</p>
+<div class="aviso"><p><strong>Receitas e alergênicos.</strong> Os ingredientes são de uma receita inventada para apresentação. Antes de vender, confira com a cozinha os ingredientes, os alergênicos, os fornecedores e o risco de contaminação no preparo. A lista curta da vitrine não é uma ficha completa de alergênicos.</p></div>
+
+<h2>Segurança</h2>
+<div class="rolar"><table>
+<tr><th scope="col">Já está no código</th><th scope="col">Conferir na hospedagem</th><th scope="col">Só você pode fazer</th></tr>
+<tr>
+<td>O site não tem cadastro, pagamento, banco de dados nem senha. Os textos entram como texto, nunca como código. Links fora do formato oficial são recusados. A sacola some quando a página é recarregada. Nada é carregado de outros sites.</td>
+<td>O arquivo <code>_headers</code> traz as regras de proteção. Netlify e Cloudflare Pages costumam ler esse arquivo sozinhos. Outras hospedagens pedem que você copie as mesmas regras no painel. Confira também se o endereço abre com <code>https://</code>.</td>
+<td>Ativar a verificação em duas etapas na hospedagem, no domínio e no e-mail. Usar uma senha diferente em cada um. Limitar quem tem acesso. Guardar cópias da última versão que funcionou.</td>
+</tr>
+</table></div>
+<p>Para ver se as regras estão ativas, abra o site no Chrome, aperte F12, vá em Rede, recarregue, toque na primeira linha e procure <code>content-security-policy</code> nos cabeçalhos de resposta.</p>
+<p>Nenhum site é totalmente seguro, e este não promete isso. A empresa de hospedagem costuma guardar registros técnicos de acesso, como o endereço IP. Se você acrescentar medição de audiência, anúncios ou mapa embutido, revise antes a política, o texto de cookies e as regras de proteção.</p>
+
+<h2>Referências para a sua revisão</h2>
+<p>Só a página da Creative Commons pôde ser aberta no ambiente em que o site foi feito. As outras estavam bloqueadas e não foram consultadas. Os textos legais foram escritos como modelo e precisam ser comparados com as leis abaixo.</p>
+<ul>
+<li><a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm" rel="noreferrer">Lei Geral de Proteção de Dados Pessoais</a></li>
+<li><a href="https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm" rel="noreferrer">Código de Defesa do Consumidor</a></li>
+<li><a href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d7962.htm" rel="noreferrer">Decreto sobre contratação no comércio eletrônico</a></li>
+<li><a href="https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia_orientativo_cookies_e_protecao_de_dados_pessoais" rel="noreferrer">Guia da ANPD sobre cookies</a></li>
+<li><a href="https://creativecommons.org/publicdomain/zero/1.0/deed.pt-br" rel="noreferrer">Licença Creative Commons CC0</a></li>
+<li><a href="https://www.w3.org/TR/WCAG22/" rel="noreferrer">Diretrizes de acessibilidade WCAG 2.2</a></li>
+<li><a href="https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html" rel="noreferrer">OWASP: exibição segura de dados</a> e <a href="https://cheatsheetseries.owasp.org/cheatsheets/Content_Security_Policy_Cheat_Sheet.html" rel="noreferrer">política de conteúdo</a></li>
+</ul>
+
+<h2>Para quem programa</h2>
+<ul>
+<li><code>node ferramentas/servidor.mjs</code> abre o site em <code>http://localhost:4173</code> e o editor em <code>http://localhost:4174</code>, só neste computador. Precisa do Node 20 ou mais novo e não instala nada.</li>
+<li><code>node ferramentas/montar.mjs</code> refaz a prévia, o editor, o cabeçalho da página e o arquivo <code>_headers</code>. Rode depois de mexer em <code>site/</code> ou em <code>editor/fonte/</code>.</li>
+<li><code>node --test testes/nucleo.test.mjs</code> confere preços, sacola, mensagem e canais. <code>node testes/navegador.mjs</code> usa o site como cliente e precisa do Playwright.</li>
+</ul>
+</main>
+</body>
+</html>

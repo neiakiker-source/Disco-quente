@@ -1,0 +1,11 @@
+DISCO QUENTE, CARDÁPIO DIGITAL
+
+Para testar o site:      abra previa/disco-quente.html com dois cliques.
+Para mudar o site:       abra editor/editor.html com dois cliques.
+Para aprender o resto:   abra GUIA-DO-PROPRIETARIO.html.
+Origem das imagens:      abra CREDITOS-DAS-IMAGENS.html.
+
+Só a pasta site/ vai para a hospedagem. O editor fica com você.
+
+O site está em modo de demonstração: nenhum pedido é enviado e
+nenhuma conversa ou loja abre de verdade.
